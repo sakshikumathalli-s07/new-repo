@@ -1,6 +1,6 @@
-I am ready to commit new text file sushma
-
-
-
-
+<<<<<< HEAD
+Master content
+=======
+Feature branch content
+>>>>>> feature-branch
 
