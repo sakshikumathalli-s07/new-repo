@@ -1,3 +1,7 @@
+<<<<<<< HEAD
 I AM CHANGE FILE SUSHMA5
 
+=======
+I am ready to commit new text file sush2
+>>>>>>> feature-branch
 
