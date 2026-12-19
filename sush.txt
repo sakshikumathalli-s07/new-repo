@@ -1,6 +1,3 @@
-<<<<<< HEAD
-Master content
-=======
-Feature branch content
->>>>>> feature-branch
+I AM CHANGE FILE SUSHMA1
+
 
